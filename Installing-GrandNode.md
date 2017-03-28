@@ -32,6 +32,6 @@ To ensure a successful installation of Grand node must have write permissions to
 
 Before running installation be sure that you have MongoDB running as service or you have MongoDB database hosting (for example MongoLAB.com). At first opening site you will be redirected to
 
- ![Installation](http://docs.grandnode.com/download/attachments/884797/29nc87.jpg?version=1&modificationDate=1453112091943&api=v2)
+ ![Installation](http://docs.grandnode.com/download/attachments/884797/image2017-3-28%208%3A38%3A18.png?version=1&modificationDate=1490683194712&api=v2)
 
 After filling the visible form you will be transferred to the main page of your shop.

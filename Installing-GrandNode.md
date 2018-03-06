@@ -35,3 +35,7 @@ Before running installation be sure that you have MongoDB running as service or 
  ![Installation](http://docs.grandnode.com/download/attachments/884797/image2017-3-28%208%3A38%3A18.png?version=1&modificationDate=1490683194712&api=v2)
 
 After filling the visible form you will be transferred to the main page of your shop.
+
+Other ways of installation:
+[How to install GrandNode with Docker](https://grandnode.com/weekly-tips-4-build-and-run-the-grandnode-with-docker-for-linux-containers)
+[How to install GrandNode with Docker for Linux containers](https://grandnode.com/how-to-install-grandnode-core-400-on-linux)

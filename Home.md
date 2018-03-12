@@ -1,7 +1,16 @@
-## GrandNode 
-Open source e-commerce software based on ASP.NET and MongoDB. We want to meet customers' requirements for stability and speed of the online store. According to the needs of the most demanding customers we decided to change engine of nopCommerce to achieve maximum performance, usability and safety. The availability of source code guarantees the safety which does not provide any paid software. People who choose to take advantage of GrandNode receive easy to use, flexible, free, fit and ready to use software.GrandNode fully adjusts to the latest e-commerce trends like responsive design, full support for mobile devices. It is optimized for search engines, because it has friendly URLs, structured content and products, meta-tags and clean code.  
-Our mission is to introduce breath of fresh air in an e-commerce market that has been dominated by brands who want to increase sales pistils, but not engaging in to sellers problems.
+![GrandNode logo](https://grandnode.com/Themes/DefaultClean/Content/images/logo.png)
 
- 
+## GrandNode 
+
+It's an open source, cross-platform e-commerce software based on ASP.NET Core 2.0 and MongoDB, non-relational database. GrandNode can be runned on any operating system - MacOS, Windows, Linux. The installation process is very simple, you can do it via Docker Hub, just look at the chapter describing "GrandNode installation with Docker" or in standard way - after uploading on server. 
+
+GrandNode can be a perfect choice for developers, who want to provide a comprehensive e-commerce software for their customers. It supports a few kinds of products:
+- **Simple products** 
+- **Grouped products**
+- **Product Kits** - Allows to create a product bundled packs - for example - Playstation with games, gamepags and cables. Product kit contains a few independent products. 
+- **Auctions** - Allows to create an auctions product. You can specify start price, buy now price. More details in dedicated page.
+- **Bookings** - Allows to create a reservations. You can generate calendar with available dates and hours of reservation. It can be useful for the hotels, apartments, courses, hairdressers, etc. 
+
+Our main goal to achieve, was to create a highly functional and the fastest e-commerce solution dedicated for developers. 
 
 We provide this documentation to help you get started creating your own online store.We will try to guide you through the difficult beginnings of each owner to create a store was your least problem.

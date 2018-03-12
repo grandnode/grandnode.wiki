@@ -1,3 +1,148 @@
+# GrandNode 4.10
+
+## Reservation System
+GrandNode works perfect for businesses that accept bookings in daily, nightly or hourly allotments. We've created a powerful reservation system, which can be used successfully in industries like:
+
+Tours - Sightseeing sessions
+
+Activities - Adventure trips
+
+Rentals - Equipment or transport
+
+Accomodation - Resorts, Inn, Campgrounds
+
+If your customer is looking for the complete e-commerce sofware with booking system, here is the solution! 
+
+More details are available in the features description.
+
+## Auctions System
+From the GrandNode 4.10 you are able to create an auction. Set the start price, specify if users can buy now your product or not and start selling! You will see all bids, customers will see all auction ongoing or ended. It gives you a huge possibilities in creating a powerful marketplace or websites like Allegro or eBay. 
+
+In the My Account section you are able to browse your bids, ended or ongoing auctions. 
+
+# Bundled Products (Product Kits)
+Bundled products are the latest product management change in GrandNode 4.10. We've created a product type "Bundled" for product bundled packs. For example if you want to sell a Playstation 4 Package with console, gamepags, camera and games, it's not a problem for GrandNode. Let's look at the example below:
+
+## Blog on homepage
+We are convinced that the blog is one of the most important feature available on the homepage. In the content marketing era, it's a must have section of your online store. We knew that the news are available, but the news are the most wanted section now. 
+
+Basically, you can show blog on homepage, specify how many items it should have and specify how many characters homepage text should contain. 
+
+## Possibility to install GrandNode on Docker
+
+## Rest of changes:
+- Change the way of importing manufacturers and categories
+- Update default theme from alpha to beta version of Bootstrap
+- Qty on catalog pages
+- Create new tokens for vendors in message templates
+- Addresses fields on vendors account
+- Added popper.js to the view of install and upgrade
+- Update library EPPlus
+- New popup after adding a product to cart/wishlist
+- Improvment scheduled tasks - you can set on which machine the task should be run
+- Add Data Protection
+- Added new settings PreventHostingStartupKey - Prevent Hosting Startup 
+(Prevents the automatic loading of hosting startup assemblies, including hosting startup assemblies configured by the app's assembly)
+- Changed the type of decimal for serialization
+- Possibility to change stores with the same URL
+- Allow user to select store
+- Add setting - Cart shared between stores
+- Support virtual directory in RoxyFileman
+- Implemented show category list in the search box
+- Individual Customer Prices for Customer Role in Product Attributes Combination
+- Added new field - Catalog price/ suggested retail price
+- Product - Added new field "External Id" for programmers to integration with external systems
+- Added "Host" directive to robots.txt
+- Added PublicAntiForgery to the Login method
+- Added new field to the product attribute combination - text field
+- Removed unnecessary fields - paypal
+- Updated address - update billing or shipping default address on customer
+- Further changes - shopping cart / bootstrap 4.0
+
+## Bug fixes
+- Fixed problem with rounding while store has many currencies
+- Fixed problem with Camel Case content folder
+- Fixed problem with importing manufacturers
+- Fixed - Uppercase (Install, upgrade view)
+- Fixed - Missing hints in admin panel
+- Added popper.js to the view of install and upgrade
+- Removed external association on the customer info tab
+- Fixed problem with non-ASCII chars in URL
+- Fixed problem with generic attributes per store
+- Fixed problem with pagination in customer tags
+- Fixed problem with PayPal
+- Fixed problem with serializer datetime
+- Fixed problem with Login (after application restart)
+- Fixed problem with rounding while store has many currencies
+- Fixed problem with show logo on Plugin list (MacOS)
+- Fixed problem - checkout page (step number)
+- Fixed show home page polls (already voted)
+- Fixed problem - Birthday reminder
+- Fixed problem JavaScript/CSS bundling and minification for linux
+- Fixed bug - show error if required selected product attributes are missing
+- Fixed View in admin panel (Queued email)
+
+# GrandNode 4.00
+
+## ASP.NET Core 2.0 – GrandNode on Linux, MacOS and Windows
+When Microsoft released ASP.NET Core 2.0 we’ve decided to implement it in our newest version of GrandNode. 
+
+ASP.NET is an open source framework available on GitHub. 
+What’s the main plus? It’s cross platform. You can run GrandNode on Windows, Linux and MacOS without problems! We’ve already tested it and it works! 
+
+More information about ASP.NET Core 2.0 are available [here](https://blogs.msdn.microsoft.com/webdev/2017/08/14/announcing-asp-net-core-2-0/)
+
+## Changes in Discount engine
+From GrandNode 4.00 you are able to calculate discounts by specified plugin. What does it mean for you? Each developer can create any kind of discount rule. 
+Discounts can be enabled or disabled by marking checkbox.
+
+We've also decided to change the way of adding coupon codes. Now you are able to create multiple coupon codes in one discount. It's also possible to buy plugin which will automatically generate few thousands of coupon codes. 
+
+
+## Amazon S3
+
+To the GrandNode we've decided to implement Amazon S3 CDN. Amazon Simple Storage Service (Amazon S3). It's simple to move large volumes of image data into or out of Amazon S3 with Amazon's cloud data migration options. 
+
+Amazon S3 has a simple web services interface that you can use to store and retrieve any amount of data, at any time, from anywhere on the web. It gives any developer access to the same highly scalable, reliable, fast, inexpensive data storage infrastructure that Amazon uses to run its own global network of web sites. The service aims to maximize benefits of scale and to pass those benefits on to developers.
+
+## Marketing Automation - Customer Tag -> Products
+
+We've made also some improvements in our Marketing Automation engine. From the newest version you are allowed to add products assigned to specified customer tag. So when your customer will have Customer Tag "Influencer", you can add products which will appear on their home page.
+
+## Individual prices per customer
+It allows you to assign individual prices to each products per customer. For example we have product XYZ:
+
+*Customer 1 has price 20$
+Customer 2 has price 21$
+Customer 3 has price 40$*
+
+It’s independent setting which can be specified in admin panel – Customer -> Individual prices. 
+
+## Vendor system changes
+From this version customers are allowed to write reviews for vendors. You can specify its description, image. Reviews are also with stars rating. 
+
+## Lower size of solution
+
+In the 3.90 version source code size was equal to 129MB. Now, source code version size is equal to 29MB. 
+
+## Rest of changes:
+- Updates of third-party libraries
+- Updates of tests
+- Remove unused files
+- Minor changes in admin panel
+- A lot of optimization and performance upgrades
+
+## Bug fixes:
+- Fixed allowed Qty dropdown in Public Store
+- Specification attributes fixes
+- Fixed „Export orders” feature
+- Fixed problem with Boards
+- Fixed problem with Discount Tab Info
+- Fixed problem with newsletter category marking
+- Deleting topic doesn't delete posts
+- StoreScopeConfiguration is calling wrong route
+- Can't view details of shipment
+
 # GrandNode 3.90
 
 ## New default template fully based on Bootstrap 4

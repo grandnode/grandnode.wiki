@@ -1,0 +1,1 @@
+We've published the guide which describes the plugin creation process. If you want to create plugins for GrandNode, it should be your next step. The most important information can be found [here.](http://docs.grandnode.com/basics-of-creating-plugins)
